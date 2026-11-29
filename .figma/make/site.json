@@ -1,0 +1,10 @@
+{
+  "description": "Helps South African university students build academic English skills through adaptive multilingual coursework, assessments, and progress tracking.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
